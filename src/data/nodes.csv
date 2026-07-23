@@ -1,66 +1,64 @@
 ﻿id,NAME,YEAR,REQUIRE,CATEGORY,TERM
-1,Triết học Mác-Lênin,1,1,Đại cương,1
-2,Hóa đại cương 1,1,1,Đại cương,1
-3,Vi tích phân 1B,1,1,Đại cương,1
-4,Thực hành vi tích phân 1B,1,1,Đại cương,1
-5,Vật lý đại cương 1 (Cơ - Nhiệt),1,1,Đại cương,1
-6,Giới thiệu ngành Vật lý y khoa,1,1,Đại cương,1
-7,Anh văn 1,1,2,Đại cương,1
-8,Thể dục 1,1,2,Đại cương,1
-9,Kinh tế chính trị Mác-Lênin,1,1,Đại cương,2
-10,Vi tích phân 2B,1,1,Đại cương,2
-11,Đại số tuyến tính,1,1,Đại cương,2
-12,Thực hành Vật lý đại cương,1,1,Đại cương,2
-13,Vật lý đại cương 2 (Điện từ - Quang),1,1,Đại cương,2
-14,Vật lý đại cương 3 (Cơ - Nhiệt nâng cao),1,1,Đại cương,2
-15,Tin học cơ sở,1,2,Đại cương,2
-16,Anh văn 2,1,2,Đại cương,2
-17,Thể dục 2,1,2,Đại cương,2
-18,Chủ nghĩa xã hội khoa học,2,1,Đại cương,1
-19,Lịch sử Đảng Cộng sản Việt Nam,2,1,Đại cương,1
-20,Hàm phức,2,1,Cơ sở ngành,1
-21,Điện tử cơ bản,2,1,Cơ sở ngành,1
-22,Xác suất thống kê,2,1,Đại cương,1
-23,Vật lý hiện đại (Lượng tử - Nguyên tử - Hạt nhân),2,1,Đại cương,1
-24,Thực hành vật lý cơ sở,2,1,Cơ sở ngành,1
-25,Kinh tế đại cương ,2,0,Đại cương,1
-26,Tâm lý đại cương ,2,0,Đại cương,1
-27,Phương pháp luận sáng tạo ,2,0,Đại cương,1
-28,Giới thiệu biến đổi khí hậu và phát triển bền vững,2,0,Đại cương,1
-29,Đổi mới sáng tạo và khởi nghiệp,2,0,Đại cương,1
-30,Anh văn 3,2,2,Cơ sở ngành,1
-31,Giáo dục quốc phòng – An ninh,2,2,Đại cương,2
-32,Cơ sở ngành Vật lý y khoa,2,1,Cơ sở ngành,2
-33,Tư tưởng Hồ Chí Minh,2,1,Đại cương,2
-34,Pháp luật đại cương,2,1,Đại cương,2
-35,Phương pháp tính,2,1,Cơ sở ngành,2
-36,Các phương pháp toán lý,2,1,Cơ sở ngành,2
-37,Cơ lượng tử 1,2,1,Cơ sở ngành,2
-38,Vật lý hạt nhân,2,1,Cơ sở ngành,2
-39,Khoa học trái đất ,2,0,Đại cương,2
-40,Môi trường đại cương ,2,0,Đại cương,2
-41,Anh văn 4,2,2,Cơ sở ngành,2
-42,Điện động lực,3,1,Cơ sở ngành,1
-43,Vật lý chất rắn,3,1,Cơ sở ngành,1
-44,Vật lý thống kê ,3,1,Cơ sở ngành,1
-45,Cơ sở vật lý phóng xạ,3,1,Chuyên ngành ,1
-46,Kỹ thuật ghi nhận bức xạ,3,1,Chuyên ngành ,1
-47,Sinh học bức xạ,3,1,Chuyên ngành ,1
-48,Cơ thể học và sinh lý học,3,1,Chuyên ngành ,1
-49,Phân tích thống kê số liệu thực nghiệm trong kỹ thuật hạt nhân,3,1,Chuyên ngành ,2
-50,Thực tập cơ sở kỹ thuật hạt nhân,3,1,Chuyên ngành ,2
-51,An toàn bức xạ,3,1,Chuyên ngành ,2
-52,Cơ sở vật lý trong xạ trị,3,1,Chuyên ngành ,2
-53,Cơ sở vật lý trong y học hạt nhân,3,1,Chuyên ngành ,2
-54,Điện tử y sinh ,3,0,Chuyên ngành ,2
-55,Vật lý y sinh ,3,0,Chuyên ngành ,2
-56,Ứng dụng tin học trong kỹ thuật hạt nhân ,3,0,Chuyên ngành ,2
-57,Thiết bị chẩn đoán và xử lý ảnh y khoa,4,1,Chuyên ngành ,1
-58,Thực tập cơ sở vật lý y khoa,4,1,Chuyên ngành ,1
-59,Thực tập chuyên đề vật lý y khoa,4,1,Chuyên ngành ,1
-60,Ứng dụng kỹ thuật hạt nhân trong công nghiệp ,4,0,Chuyên ngành ,1
-61,Ứng dụng kỹ thuật hạt nhân trong môi trường và thủy văn ,4,0,Chuyên ngành ,1
-62,Vật lý hạt cơ bản ,4,0,Chuyên ngành ,1
-63,Thiết bị và quy trình kỹ thuật trong chuẩn đoán hình ảnh ,4,0,Chuyên ngành ,1
-64,Nguyên lý và ứng dụng máy gia tốc ,4,0,Chuyên ngành ,1
-65,Khóa luận tốt nghiệp,4,1,Tốt nghiệp,2
+1,Vi tích phân 1B,1,1,Đại cương,1
+2,Thực hành vi tích phân 1B,1,1,Đại cương,1
+3,Vật lý đại cương 1 (Cơ - Nhiệt),1,1,Đại cương,1
+4,Giới thiệu ngành Vật lý y khoa,1,1,Đại cương,1
+5,Thể dục 1,1,2,Đại cương,1
+6,Tiếng anh chuyên ngành,1,1,Cơ sở ngành,2
+7,Hóa đại cương 1,1,1,Đại cương,2
+8,Vi tích phân 2B,1,1,Đại cương,2
+9,Vật lý đại cương 2 (Điện từ - Quang),1,1,Đại cương,2
+10,Vật lý đại cương 3 (Cơ - Nhiệt nâng cao),1,1,Đại cương,2
+11,Đại số tuyến tính,1,1,Đại cương,3
+12,Điện tử cơ bản,2,1,Cơ sở ngành,3
+13,Thực hành Vật lý đại cương,1,1,Cơ sở ngành,3
+14,Vật lý hiện đại (Lượng tử - Nguyên tử - Hạt nhân),1,1,Đại cương,3
+15,Thể dục 2,1,2,Đại cương,3
+16,Giáo dục quốc phòng – An ninh,1,2,Đại cương,3
+17,Triết học Mác-Lênin,2,1,Đại cương,4
+18,Kinh tế chính trị Mác-Lênin,2,1,Đại cương,4
+19,Xác suất thống kê,2,1,Đại cương,4
+20,Cơ lượng tử ,2,1,Cơ sở ngành,4
+21,Thực hành vật lý cơ sở,2,1,Cơ sở ngành,4
+22,Khoa học trái đất ,2,0,Đại cương,4
+23,Môi trường đại cương ,2,0,Đại cương,4
+24,Giới thiệu biến đổi khí hậu và phát triển bền vững,2,0,Đại cương,4
+25,Hàm phức,2,1,Cơ sở ngành,5
+26,Chủ nghĩa xã hội khoa học,2,1,Đại cương,5
+27,Kinh tế đại cương ,2,0,Đại cương,5
+28,Tâm lý đại cương ,2,0,Đại cương,5
+29,Phương pháp luận sáng tạo ,2,0,Đại cương,5
+30,Vật lý hạt nhân,2,1,Cơ sở ngành,5
+31,Điện động lực,3,1,Cơ sở ngành,5
+32,Cơ sở ngành Vật lý y khoa,2,1,Cơ sở ngành,5
+33,Phương pháp tính,2,1,Cơ sở ngành,6
+34,Cơ sở vật lý phóng xạ,2,1,Chuyên ngành ,6
+35,Kỹ thuật ghi nhận bức xạ,2,1,Chuyên ngành ,6
+36,Phân tích thống kê số liệu thực nghiệm trong kỹ thuật hạt nhân,2,1,Chuyên ngành ,6
+37,Pháp luật đại cương,3,1,Đại cương,7
+38,Các phương pháp toán lý,3,1,Cơ sở ngành,7
+39,Sinh học bức xạ,3,1,Chuyên ngành ,7
+40,Cơ thể học và sinh lý học,3,1,Chuyên ngành ,7
+41,An toàn bức xạ,3,1,Chuyên ngành ,8
+42,Cơ sở vật lý trong xạ trị,3,1,Chuyên ngành ,8
+43,Cơ sở vật lý trong y học hạt nhân,3,1,Chuyên ngành ,8
+44,Lập trình ứng dụng,3,1,Chuyên ngành ,8
+45,Lịch sử Đảng Cộng sản Việt Nam,3,1,Đại cương,9
+46,Tư tưởng Hồ Chí Minh,3,1,Đại cương,9
+47,Thực tập cơ sở,3,1,Chuyên ngành ,9
+48,Nguyên lý và kỹ thuật chuẩn đoán hình ảnh X-Quang,3,1,Chuyên ngành ,9
+49,Thiết bị chẩn đoán và xử lý ảnh y khoa,4,1,Chuyên ngành ,10
+50,Thực tập chuyên đề,4,1,Chuyên ngành ,10
+51,Vật lý hạt cơ bản ,4,0,Chuyên ngành ,10
+52,Nguyên lý và ứng dụng máy gia tốc ,4,0,Chuyên ngành ,10
+53,Ứng dụng kỹ thuật hạt nhân trong môi trường và thủy văn ,4,0,Chuyên ngành ,10
+54,Seminar cơ sở vật lý y khoa,4,0,Chuyên ngành ,10
+55,Dược chất phóng xạ,4,0,Chuyên ngành ,10
+56,Phương pháp chuẩn liểu chùm tia xạ trị,4,0,Chuyên ngành ,10
+57,Lập kế hoạch xạ trị ngoài và xạ trị áp sát,4,0,Chuyên ngành ,10
+58,Thực tập thực tế,4,1,Chuyên ngành ,11
+59,Nguyên lý và kỹ thuật chẩn đoán hình ảnh MRI – Siêu âm,4,1,Chuyên ngành ,11
+60,Seminar chuyên đề Vật lý y khoa,4,0,Chuyên ngành ,11
+61,Ứng dụng trí tuệ nhân tạo trong Vật lý y khoa,4,0,Chuyên ngành ,11
+62,Mô phỏng các bài toán trong Vật lý y khoa,4,0,Chuyên ngành ,11
+63,Khóa luận tốt nghiệp,4,1,Tốt nghiệp,12
