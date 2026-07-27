@@ -5,6 +5,7 @@ async function loadNodeLinks(){
     const nodes = await d3.csv("src/data/nodes.csv")
     .then(d=>{
         d.forEach(element => {
+            element.CATEGORY = element.CATEGORY?element.CATEGORY.trim():"";
             ["id","YEAR","TERM","REQUIRE"].forEach(k=>element[k]= +element[k]);
             maxTerm = Math.max(element["TERM"],maxTerm);
         });
